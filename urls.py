@@ -1,0 +1,4 @@
+from django.contrib import admin
+from django.urls import path
+from colis import views
+urlpatterns=[path("admin/",admin.site.urls),path("",views.accueil,name="accueil"),path("connexion/",views.connexion,name="connexion"),path("deconnexion/",views.deconnexion,name="deconnexion"),path("dashboard/",views.dashboard,name="dashboard"),path("colis/",views.colis_liste,name="colis_liste"),path("colis/nouveau/",views.colis_nouveau,name="colis_nouveau"),path("colis/<int:pk>/",views.colis_detail,name="colis_detail"),path("colis/<int:pk>/statut/",views.colis_statut,name="colis_statut"),path("suivi/",views.suivi,name="suivi"),path("gares/",views.gares,name="gares"),path("lignes/",views.lignes,name="lignes"),path("chauffeurs/",views.chauffeurs,name="chauffeurs"),path("vehicules/",views.vehicules,name="vehicules"),path("voyages/",views.voyages,name="voyages"),path("rapports/",views.rapports,name="rapports")]
